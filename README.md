@@ -6,7 +6,7 @@
 
 **I designed and built a privacy-first fullscreen clock for macOS as a complete desktop product.**
 
-[Product page](https://vmnorth.com/flipclock) · [Support](https://vmnorth.com/flipclock/support) · [Privacy](https://vmnorth.com/flipclock/privacy)
+[Mac App Store](https://apps.apple.com/app/flipclock-display/id6759590290) · [Product](https://vmnorth.com/flipclock) · [Support](https://vmnorth.com/flipclock/support) · [Privacy](https://vmnorth.com/flipclock/privacy) · [Terms](https://vmnorth.com/flipclock/terms)
 
 ![FlipClock Display fullscreen product view](./screenshots/product-hero.png)
 
@@ -15,11 +15,27 @@
 | | |
 | --- | --- |
 | **Product** | I built a macOS desktop fullscreen flip clock with live customization, optional weather, automation, and multi-display support. |
-| **Platform** | I target macOS 13 and later. |
+| **Availability** | Version 1.0.4 is available on the Mac App Store. It was released on August 30, 2026, following the product's public launch on August 10, 2026. |
+| **Platform** | I support Apple silicon Macs running macOS 13 or later. |
 | **My role** | I owned product definition, UX/UI, frontend, native integration, monetization, privacy, accessibility, release engineering, and documentation. |
 | **Core stack** | I used React, TypeScript, Canvas 2D, Tauri, Rust, and Swift. |
 | **Native services** | I integrated StoreKit, Apple WeatherKit, Apple geocoding, display and idle APIs, and Launch at Login. |
-| **Business model** | I designed a useful Free experience with optional yearly and lifetime Pro purchases. |
+| **Business model** | I designed a useful Free experience with optional Yearly Pro and Lifetime Pro purchases. The Yearly option includes a 3-day free trial for eligible new subscribers. |
+
+## Available on the Mac App Store
+
+FlipClock Display launched publicly on the Mac App Store on August 10, 2026. The current release is **version 1.0.4**, released on **August 30, 2026**, for **Apple silicon Macs running macOS 13 or later**.
+
+It is a free download with an optional Yearly Pro subscription, including a 3-day free trial for eligible new subscribers, or a one-time Lifetime Pro purchase.
+
+- **Free:** the complete primary-display clock experience, including live preview, sound, layout, time format, and custom colour controls.
+- **Yearly Pro:** an auto-renewable subscription with a 3-day free trial for eligible new subscribers.
+- **Lifetime Pro:** a one-time purchase that unlocks the same Pro feature set without a subscription.
+- **Restore Purchases:** available from the settings window for purchases associated with the user's Apple Account.
+
+Apple manages trial eligibility, billing, subscription renewal, purchase history, and refunds. The subscription configuration includes a 16-day Billing Grace Period for eligible renewal issues. No account with FlipClock or VM North is required.
+
+See the public [version history](./CHANGELOG.md) for release details.
 
 ## Why I Built It
 
@@ -67,7 +83,7 @@ The screenshots in this public package use demonstration content and do not expo
 - **Desktop architecture:** I separated the fullscreen overlay from the settings and commerce window, then coordinated both through Tauri.
 - **Native integration:** I implemented Rust and Swift paths for window behaviour, display targeting, idle detection, StoreKit, WeatherKit, geocoding, and Launch at Login.
 - **Commerce:** I designed purchase, restore, entitlement reconciliation, and recovery flows for yearly and lifetime products.
-- **Delivery:** I prepared separate App Store and direct-distribution build paths, signing and packaging checks, review material, privacy documentation, and support documentation.
+- **Delivery:** I built separate App Store and direct-distribution paths and shipped the Mac App Store release, supported by signing and packaging checks, review material, privacy documentation, support documentation, and post-launch updates.
 
 ## How I Structured the Product
 
@@ -89,23 +105,40 @@ This design keeps commerce and configuration out of the fullscreen experience wh
 - In the App Store build, optional weather uses Apple WeatherKit and Apple geocoding. Explicitly enabled non-App-Store diagnostic builds can use an Open-Meteo fallback.
 - I persist settings, cached weather, and entitlement state locally so the main experience remains local-first.
 
+## Version 1.0.4
+
+Version 1.0.4 focused on StoreKit reliability and accessible purchase recovery:
+
+- improved recognition and restoration of existing Pro purchases after reinstalling or reopening the app;
+- prevented checkout while the App Store is still verifying existing Yearly or Lifetime access;
+- prevented a second checkout while an App Store transaction is pending;
+- activated Pro automatically when a later verified transaction update arrives;
+- preserved Pro access during Apple's Billing Grace Period and transient StoreKit failures;
+- improved keyboard focus and screen-reader status announcements in purchase and reset dialogs; and
+- restricted StoreKit purchase commands to the Mac App Store build.
+
+This update did not change the Free/Pro feature model, privacy behaviour, or minimum macOS version. Full public notes are in the [changelog](./CHANGELOG.md).
+
 ## Privacy and Accessibility
 
 I designed privacy into the product rather than treating it as a release-only document:
 
 - I do not require a FlipClock account.
-- I do not include advertising, behavioural tracking, or analytics SDKs.
-- I do not operate a developer-owned weather proxy or user database.
-- I request weather and location only after the user enables the feature.
-- I keep application settings and cached state on the device.
+- The macOS app contains no analytics, tracking, or advertising SDKs. It also contains no device fingerprinting or developer-operated crash reporting.
+- The core clock works locally and does not make weather or location requests.
+- Optional weather starts only after the user enables it and saves a coarse or precise location. The selected coordinates are sent directly to Apple WeatherKit and Apple geocoding, not to VM North or a developer-owned weather proxy.
+- Settings, selected coordinates, cached Apple Weather responses, and the StoreKit entitlement result are stored locally in the app sandbox. They are not synced to a FlipClock account or stored in a developer database.
+- Apple processes App Store purchases. FlipClock receives the entitlement result needed to unlock Pro and does not receive payment-card details.
+
+The complete disclosure, including how to disable weather and remove locally stored coordinates and caches, is available in the [Privacy Policy](https://vmnorth.com/flipclock/privacy).
 
 I implemented accessibility support through semantic controls, descriptive labels and live regions, keyboard-friendly interactions, increased-contrast styling, reduced-motion behaviour, and status cues that do not depend on colour alone.
 
 ## Quality and Delivery
 
-I maintain a private engineering workspace with checks for linting, TypeScript and production builds, documentation consistency, native capability boundaries, signing, packaging, and deterministic purchase scenarios. I also maintain App Store review notes, privacy disclosures, accessibility decisions, sandbox purchase scenarios, and release verification material.
+I maintain a private engineering workspace with checks for linting, TypeScript and production builds, documentation consistency, native capability boundaries, signing, packaging, and deterministic purchase scenarios. I also maintain App Store review notes, privacy disclosures, accessibility decisions, sandbox purchase scenarios, and release verification material. FlipClock Display launched on the Mac App Store on August 10, 2026, and I delivered version 1.0.4 on August 30, 2026.
 
-This work demonstrates that I can carry a desktop product from product definition through native implementation, monetization, validation, packaging, and release preparation.
+This work demonstrates that I can carry a desktop product from product definition through native implementation, monetization, validation, App Store submission, public launch, and post-release maintenance.
 
 ## Recruiter Review
 
@@ -113,4 +146,4 @@ For a short hiring-focused summary, read [My Project Brief](./PROJECT_BRIEF.md).
 
 ## Repository Scope
 
-I keep this repository intentionally presentation-only. I include selected screenshots and hiring documentation, but I do not publish application source code, build configuration, credentials, certificates, provisioning profiles, logs, databases, user data, or private release evidence.
+I keep this repository intentionally presentation-only. I include selected screenshots and hiring documentation, but I do not publish application source code, build configuration, credentials, certificates, provisioning profiles, logs, databases, user data, or private release evidence. These materials are proprietary and provided under the terms in [LICENSE.md](./LICENSE.md); no source-code licence is granted or implied.

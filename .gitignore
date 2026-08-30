@@ -10,20 +10,35 @@ data/
 dist/
 build/
 target/
+release-evidence/
+App_Store_Submission_Pack/
+FlipClock_GitBook/
 node_modules/
 coverage/
 test-results/
 tmp/
+.iap-manual/
 
 .env
 .env.*
 *.pem
 *.p12
 *.cer
+*.p8
+*.key
+*.csr
+*.der
 *.provisionprofile
 *.mobileprovision
 *.entitlements
 *.plist
+*.app
+*.pkg
+*.dmg
+*.xcarchive
+*.xcresult
+*.storekit
+DerivedData/
 
 package.json
 package-lock.json

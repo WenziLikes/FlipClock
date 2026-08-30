@@ -6,6 +6,12 @@ I built FlipClock Display as a polished macOS desktop product that turns a prima
 
 I owned the work end to end: product definition, UX/UI, frontend architecture, Canvas rendering, native Rust and Swift integrations, Free/Pro design, StoreKit flows, release engineering, privacy, accessibility, and documentation.
 
+## Availability
+
+FlipClock Display launched publicly on the Mac App Store on August 10, 2026. The current release is **version 1.0.4**, released on **August 30, 2026**, for **Apple silicon Macs running macOS 13 or later**.
+
+[Mac App Store](https://apps.apple.com/app/flipclock-display/id6759590290) · [Product](https://vmnorth.com/flipclock) · [Support](https://vmnorth.com/flipclock/support) · [Privacy](https://vmnorth.com/flipclock/privacy) · [Terms](https://vmnorth.com/flipclock/terms)
+
 ## What I Delivered
 
 ### A Complete Desktop Experience
@@ -14,7 +20,7 @@ I created a dedicated settings workspace with a live preview and a separate full
 
 ### Product and Business Thinking
 
-I kept the core clock useful for free and made Pro value explicit. I implemented yearly and lifetime purchase options, restoration, entitlement recovery, and clear handling for cancelled, pending, delayed, timed-out, or unavailable purchase states.
+I kept the complete primary-display clock experience useful for free and made Pro value explicit. I implemented a Yearly Pro subscription with a 3-day free trial for eligible new subscribers, a one-time Lifetime Pro purchase, restoration, entitlement recovery, and clear handling for cancelled, pending, delayed, timed-out, or unavailable purchase states. Apple manages eligibility and billing; no FlipClock account is required.
 
 ### Frontend and Visual Engineering
 
@@ -26,11 +32,11 @@ I used Tauri and Rust to coordinate windows, displays, idle state, persistence, 
 
 ### Privacy and Accessibility
 
-I made the core clock local and account-free. I do not include advertising, analytics SDKs, or behavioural tracking. I request optional weather and location only after user action. I implemented semantic controls, descriptive labels, live regions, contrast support, reduced-motion behaviour, and non-colour-only status cues.
+I made the core clock local and account-free. The macOS app contains no analytics, tracking, or advertising SDKs. It also contains no device fingerprinting or developer-operated crash reporting. Optional weather starts only after the user enables it and saves a coarse or precise location; the selected coordinates go directly to Apple WeatherKit and Apple geocoding rather than to VM North. Settings, selected coordinates, cached weather, and entitlement state remain in the app sandbox and are not stored in a developer database. I also implemented semantic controls, descriptive labels, live regions, contrast support, reduced-motion behaviour, and non-colour-only status cues.
 
 ### Release Ownership
 
-I prepared separate App Store and direct-distribution paths and maintain validation for builds, native capabilities, signing, packaging, purchase scenarios, privacy disclosures, support material, and App Store review.
+I built separate App Store and direct-distribution paths, shipped the Mac App Store release, and maintain validation for builds, native capabilities, signing, packaging, purchase scenarios, privacy disclosures, support material, App Store review, public launch, and post-release updates. Version 1.0.4 improved purchase restoration after reinstall, prevented overlapping or premature checkout, preserved access during eligible grace periods and transient StoreKit failures, and improved purchase-dialog accessibility.
 
 ## Skills Demonstrated
 
@@ -57,10 +63,10 @@ I prepared separate App Store and direct-distribution paths and maintain validat
 
 ## Resume Summary
 
-> I designed and built a privacy-first macOS desktop product with React, TypeScript, Canvas 2D, Tauri, Rust, and Swift, including native StoreKit purchases, WeatherKit integration, display automation, accessibility support, and App Store release workflows.
+> I designed, built, and shipped a privacy-first Apple silicon macOS product with React, TypeScript, Canvas 2D, Tauri, Rust, and Swift, including native StoreKit purchases, WeatherKit integration, display automation, accessibility support, and App Store launch and update workflows.
 
 ## Public Package
 
-I keep this package intentionally limited to recruiter-facing documentation and selected product screenshots. I do not publish the application source code or private release material here.
+I keep this package intentionally limited to recruiter-facing documentation and selected product screenshots. I do not publish the application source code or private release material here. The public texts, images, screenshots, and brand materials are proprietary; see [LICENSE.md](./LICENSE.md). No licence to the unpublished source code is granted or implied.
 
 Return to the [project overview](./README.md) for screenshots and the full product story.
