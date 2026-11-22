@@ -15,7 +15,7 @@
 | | |
 | --- | --- |
 | **Product** | I built a macOS desktop fullscreen flip clock with live customization, optional weather, automation, and multi-display support. |
-| **Availability** | Version 1.0.4 is available on the Mac App Store. It was released on August 30, 2026, following the product's public launch on August 10, 2026. |
+| **Availability** | Version 1.0.6 is available on the Mac App Store. |
 | **Platform** | I support Apple silicon Macs running macOS 13 or later. |
 | **My role** | I owned product definition, UX/UI, frontend, native integration, monetization, privacy, accessibility, release engineering, and documentation. |
 | **Core stack** | I used React, TypeScript, Canvas 2D, Tauri, Rust, and Swift. |
@@ -24,11 +24,11 @@
 
 ## Available on the Mac App Store
 
-FlipClock Display launched publicly on the Mac App Store on August 10, 2026. The current release is **version 1.0.4**, released on **August 30, 2026**, for **Apple silicon Macs running macOS 13 or later**.
+FlipClock Display launched publicly on the Mac App Store on August 10, 2026. **Version 1.0.6** was released on **November 17, 2026 (UTC)** for **Apple silicon Macs running macOS 13 or later**.
 
 It is a free download with an optional Yearly Pro subscription, including a 3-day free trial for eligible new subscribers, or a one-time Lifetime Pro purchase.
 
-- **Free:** the complete primary-display clock experience, including live preview, sound, layout, time format, and custom colour controls.
+- **Free:** open fullscreen on the primary display from Settings and press Esc to return. Includes three free themes, live preview, sound, layout, time format, and custom colour controls.
 - **Yearly Pro:** an auto-renewable subscription with a 3-day free trial for eligible new subscribers.
 - **Lifetime Pro:** a one-time purchase that unlocks the same Pro feature set without a subscription.
 - **Restore Purchases:** available from the settings window for purchases associated with the user's Apple Account.
@@ -47,7 +47,7 @@ The core clock works locally without an account or internet connection. Weather 
 
 - I made the primary-display clock, live preview, sound, layout, time format, and custom colour controls useful in the Free experience.
 - I added a live preview so changes can be reviewed before opening the fullscreen overlay.
-- I built premium themes, optional weather, Launch at Login, automatic night dimming, precise idle timing, manual fullscreen opening, and secondary-display targeting as Pro capabilities.
+- I built premium themes, optional weather, Launch at Login, automatic night dimming, precise idle timing, and secondary-display selection as Pro capabilities.
 - I added yearly and lifetime StoreKit purchase options, purchase restoration, and entitlement recovery.
 - I handle cancelled, pending, delayed, unavailable, and timed-out purchase states instead of assuming every StoreKit request succeeds immediately.
 - I added automatic idle launch, cursor management, display selection, and window behaviour that feel native to macOS.
@@ -55,21 +55,17 @@ The core clock works locally without an account or internet connection. Weather 
 
 ## Selected Screenshots
 
+These images are from the published 1.0.6 Mac App Store listing.
+
 <table>
   <tr>
     <td width="50%">
-      <strong>High-contrast customization</strong><br><br>
-      <img src="./screenshots/theme-contrast.png" alt="FlipClock Display with a high-contrast custom accent theme">
+      <strong>Free and Pro themes</strong><br><br>
+      <img src="./screenshots/themes.png" alt="Four FlipClock Display themes with Free and Pro labels">
     </td>
     <td width="50%">
-      <strong>Light theme</strong><br><br>
-      <img src="./screenshots/theme-mint.png" alt="FlipClock Display using a light mint theme">
-    </td>
-  </tr>
-  <tr>
-    <td colspan="2">
-      <strong>Colour controls with a live clock preview</strong><br><br>
-      <img src="./screenshots/customization-workspace.png" alt="FlipClock Display colour controls beside a live clock preview">
+      <strong>Optional Pro weather</strong><br><br>
+      <img src="./screenshots/weather.png" alt="FlipClock Display with the local forecast widget and Apple Weather attribution">
     </td>
   </tr>
 </table>
@@ -105,19 +101,11 @@ This design keeps commerce and configuration out of the fullscreen experience wh
 - In the App Store build, optional weather uses Apple WeatherKit and Apple geocoding. Explicitly enabled non-App-Store diagnostic builds can use an Open-Meteo fallback.
 - I persist settings, cached weather, and entitlement state locally so the main experience remains local-first.
 
-## Version 1.0.4
+## Version 1.0.6
 
-Version 1.0.4 focused on StoreKit reliability and accessible purchase recovery:
+Version 1.0.6 added immediate Free fullscreen, applies the selected premium theme after a verified purchase or restore, remembers the preferred display across disconnects, and simplifies the Pro plans and weather setup.
 
-- improved recognition and restoration of existing Pro purchases after reinstalling or reopening the app;
-- prevented checkout while the App Store is still verifying existing Yearly or Lifetime access;
-- prevented a second checkout while an App Store transaction is pending;
-- activated Pro automatically when a later verified transaction update arrives;
-- preserved Pro access during Apple's Billing Grace Period and transient StoreKit failures;
-- improved keyboard focus and screen-reader status announcements in purchase and reset dialogs; and
-- restricted StoreKit purchase commands to the Mac App Store build.
-
-This update did not change the Free/Pro feature model, privacy behaviour, or minimum macOS version. Full public notes are in the [changelog](./CHANGELOG.md).
+Full public notes are in the [changelog](./CHANGELOG.md).
 
 ## Privacy and Accessibility
 
@@ -136,7 +124,7 @@ I implemented accessibility support through semantic controls, descriptive label
 
 ## Quality and Delivery
 
-I maintain a private engineering workspace with checks for linting, TypeScript and production builds, documentation consistency, native capability boundaries, signing, packaging, and deterministic purchase scenarios. I also maintain App Store review notes, privacy disclosures, accessibility decisions, sandbox purchase scenarios, and release verification material. FlipClock Display launched on the Mac App Store on August 10, 2026, and I delivered version 1.0.4 on August 30, 2026.
+I maintain a private engineering workspace with checks for linting, TypeScript and production builds, documentation consistency, native capability boundaries, signing, packaging, and deterministic purchase scenarios. I also maintain App Store review notes, privacy disclosures, accessibility decisions, sandbox purchase scenarios, and release verification material.
 
 This work demonstrates that I can carry a desktop product from product definition through native implementation, monetization, validation, App Store submission, public launch, and post-release maintenance.
 

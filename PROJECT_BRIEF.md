@@ -8,7 +8,7 @@ I owned the work end to end: product definition, UX/UI, frontend architecture, C
 
 ## Availability
 
-FlipClock Display launched publicly on the Mac App Store on August 10, 2026. The current release is **version 1.0.4**, released on **August 30, 2026**, for **Apple silicon Macs running macOS 13 or later**.
+FlipClock Display launched publicly on the Mac App Store on August 10, 2026. **Version 1.0.6** was released on **November 17, 2026 (UTC)** for **Apple silicon Macs running macOS 13 or later**.
 
 [Mac App Store](https://apps.apple.com/app/flipclock-display/id6759590290) · [Product](https://vmnorth.com/flipclock) · [Support](https://vmnorth.com/flipclock/support) · [Privacy](https://vmnorth.com/flipclock/privacy) · [Terms](https://vmnorth.com/flipclock/terms)
 
@@ -20,7 +20,7 @@ I created a dedicated settings workspace with a live preview and a separate full
 
 ### Product and Business Thinking
 
-I kept the complete primary-display clock experience useful for free and made Pro value explicit. I implemented a Yearly Pro subscription with a 3-day free trial for eligible new subscribers, a one-time Lifetime Pro purchase, restoration, entitlement recovery, and clear handling for cancelled, pending, delayed, timed-out, or unavailable purchase states. Apple manages eligibility and billing; no FlipClock account is required.
+I made immediate fullscreen on the primary display available for free. I implemented a Yearly Pro subscription with a 3-day free trial for eligible new subscribers, a one-time Lifetime Pro purchase, restoration, entitlement recovery, and clear handling for cancelled, pending, delayed, timed-out, or unavailable purchase states. Apple manages eligibility and billing. The app works without a FlipClock account.
 
 ### Frontend and Visual Engineering
 
@@ -36,7 +36,7 @@ I made the core clock local and account-free. The macOS app contains no analytic
 
 ### Release Ownership
 
-I built separate App Store and direct-distribution paths, shipped the Mac App Store release, and maintain validation for builds, native capabilities, signing, packaging, purchase scenarios, privacy disclosures, support material, App Store review, public launch, and post-release updates. Version 1.0.4 improved purchase restoration after reinstall, prevented overlapping or premature checkout, preserved access during eligible grace periods and transient StoreKit failures, and improved purchase-dialog accessibility.
+I built separate App Store and direct-distribution paths, shipped the Mac App Store release, and maintain validation for builds, native capabilities, signing, packaging, purchases, privacy, App Review, and post-release updates. In 1.0.6, I opened primary-display fullscreen to Free users, applied the chosen theme after a verified upgrade, and preserved the preferred display across disconnects. See the [release history](./CHANGELOG.md) for earlier StoreKit reliability and accessibility changes.
 
 ## Skills Demonstrated
 

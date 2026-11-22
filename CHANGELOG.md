@@ -2,6 +2,17 @@
 
 This file records public, user-facing changes to FlipClock Display. Internal build artifacts, credentials, reviewer information, transaction data, and private release evidence are intentionally excluded from this presentation-only repository.
 
+## 1.0.6 — November 17, 2026 (UTC)
+
+- Open fullscreen for free on the primary display from Settings. Press Esc to return.
+- Apply the selected premium theme after a verified Pro purchase or restore.
+- Remember the preferred display when it is disconnected.
+- Clarify Pro checkout and optional weather setup.
+
+## 1.0.5 — October 20, 2026
+
+- Refreshed the app icon and improved visibility in macOS dark icon appearance.
+
 ## 1.0.4 — August 30, 2026
 
 - Improved recognition and restoration of existing Pro purchases after reinstalling or reopening the app.
