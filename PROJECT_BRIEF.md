@@ -8,7 +8,7 @@ I owned the work end to end: product definition, UX/UI, frontend architecture, C
 
 ## Availability
 
-FlipClock Display launched publicly on the Mac App Store on August 10, 2026. **Version 1.0.6** was released on **November 17, 2026 (UTC)** for **Apple silicon Macs running macOS 13 or later**.
+FlipClock Display launched publicly on the Mac App Store on August 10, 2026. **Version 1.2.0** was released on **November 28, 2026 (UTC)** for **Apple silicon Macs running macOS 13 or later**.
 
 [Mac App Store](https://apps.apple.com/app/flipclock-display/id6759590290) · [Product](https://vmnorth.com/flipclock) · [Support](https://vmnorth.com/flipclock/support) · [Privacy](https://vmnorth.com/flipclock/privacy) · [Terms](https://vmnorth.com/flipclock/terms)
 
@@ -36,7 +36,7 @@ I made the core clock local and account-free. The macOS app contains no analytic
 
 ### Release Ownership
 
-I built separate App Store and direct-distribution paths, shipped the Mac App Store release, and maintain validation for builds, native capabilities, signing, packaging, purchases, privacy, App Review, and post-release updates. In 1.0.6, I opened primary-display fullscreen to Free users, applied the chosen theme after a verified upgrade, and preserved the preferred display across disconnects. See the [release history](./CHANGELOG.md) for earlier StoreKit reliability and accessibility changes.
+I built separate App Store and direct-distribution paths, shipped the Mac App Store release, and maintain validation for builds, native capabilities, signing, packaging, purchases, privacy, App Review, and post-release updates. In 1.2.0, I added overnight schedules and made automatic launch wait for detected calls, playback and screen sharing to end. The idle timer then starts over so the clock stays out of the way when someone returns to work. I also added OLED protection and custom backgrounds that stay on the Mac. See the [release history](./CHANGELOG.md) for the full sequence of updates.
 
 ## Skills Demonstrated
 

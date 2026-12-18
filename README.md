@@ -15,7 +15,7 @@
 | | |
 | --- | --- |
 | **Product** | I built a macOS desktop fullscreen flip clock with live customization, optional weather, automation, and multi-display support. |
-| **Availability** | Version 1.0.6 is available on the Mac App Store. |
+| **Availability** | Version 1.2.0 is available on the Mac App Store. |
 | **Platform** | I support Apple silicon Macs running macOS 13 or later. |
 | **My role** | I owned product definition, UX/UI, frontend, native integration, monetization, privacy, accessibility, release engineering, and documentation. |
 | **Core stack** | I used React, TypeScript, Canvas 2D, Tauri, Rust, and Swift. |
@@ -24,7 +24,7 @@
 
 ## Available on the Mac App Store
 
-FlipClock Display launched publicly on the Mac App Store on August 10, 2026. **Version 1.0.6** was released on **November 17, 2026 (UTC)** for **Apple silicon Macs running macOS 13 or later**.
+FlipClock Display launched publicly on the Mac App Store on August 10, 2026. **Version 1.2.0** was released on **November 28, 2026 (UTC)** for **Apple silicon Macs running macOS 13 or later**.
 
 It is a free download with an optional Yearly Pro subscription, including a 3-day free trial for eligible new subscribers, or a one-time Lifetime Pro purchase.
 
@@ -55,7 +55,7 @@ The core clock works locally without an account or internet connection. Weather 
 
 ## Selected Screenshots
 
-These images are from the published 1.0.6 Mac App Store listing.
+These screenshots show the themes and weather controls from the 1.0.6 Mac App Store listing.
 
 <table>
   <tr>
@@ -101,11 +101,14 @@ This design keeps commerce and configuration out of the fullscreen experience wh
 - In the App Store build, optional weather uses Apple WeatherKit and Apple geocoding. Explicitly enabled non-App-Store diagnostic builds can use an Open-Meteo fallback.
 - I persist settings, cached weather, and entitlement state locally so the main experience remains local-first.
 
-## Version 1.0.6
+## What’s new in 1.2.0
 
-Version 1.0.6 added immediate Free fullscreen, applies the selected premium theme after a verified purchase or restore, remembers the preferred display across disconnects, and simplifies the Pro plans and weather setup.
+- Schedule automatic launch for specific days and hours, including overnight periods. You can also require an external display.
+- Smart exclusions pause automatic launch when the Mac detects media playback, a call, screen sharing or a fullscreen app. The idle timer restarts when the activity ends.
+- OLED protection offers subtle pixel shifts and a pure black background.
+- Pro users can choose a gradient, a local photo or their Mac wallpaper. Images stay on the Mac.
 
-Full public notes are in the [changelog](./CHANGELOG.md).
+See the [version history](./CHANGELOG.md) for earlier updates, including language and date controls in 1.1.0.
 
 ## Privacy and Accessibility
 
