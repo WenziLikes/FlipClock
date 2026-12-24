@@ -53,24 +53,32 @@ The core clock works locally without an account or internet connection. Weather 
 - I added automatic idle launch, cursor management, display selection, and window behaviour that feel native to macOS.
 - I made the product a regular macOS application with an idle-triggered overlay; it is not a `.saver` module.
 
-## Selected Screenshots
+## Screenshots from version 1.2.0
 
-These screenshots show the themes and weather controls from the 1.0.6 Mac App Store listing.
+The clock above and these four settings screens come from the November 28 release. Select a screenshot to open it at full size.
 
-<table>
-  <tr>
-    <td width="50%">
-      <strong>Free and Pro themes</strong><br><br>
-      <img src="./screenshots/themes.png" alt="Four FlipClock Display themes with Free and Pro labels">
-    </td>
-    <td width="50%">
-      <strong>Optional Pro weather</strong><br><br>
-      <img src="./screenshots/weather.png" alt="FlipClock Display with the local forecast widget and Apple Weather attribution">
-    </td>
-  </tr>
-</table>
+| Launch schedule | Custom background · Pro |
+| --- | --- |
+| [![Schedule an overnight window and require an external display](screenshots/schedule.png)](screenshots/schedule.png) | [![Choose a gradient for the fullscreen clock](screenshots/background.png)](screenshots/background.png) |
+| **OLED protection** | **Smart exclusions** |
+| [![Configure pixel shifting and a pure black background](screenshots/oled.png)](screenshots/oled.png) | [![Choose when to delay automatic launch](screenshots/exclusions.png)](screenshots/exclusions.png) |
 
-The screenshots in this public package use demonstration content and do not expose user location data.
+## In development · Weather over Banff
+
+I built a WeatherKit prototype that turns the forecast into a scene around the clock. These screenshots use demonstration data from a development build. **The expanded view is not included in Mac App Store version 1.2.0.**
+
+[![A movable forecast panel over a rainy mountain lake in Banff](screenshots/banff-rain.jpg)](screenshots/banff-rain.jpg)
+
+| Sunset | Snow |
+| --- | --- |
+| [![Warm light over the mountains at sunset](screenshots/banff-dusk.jpg)](screenshots/banff-dusk.jpg) | [![Snow falling above the lake](screenshots/banff-snow.jpg)](screenshots/banff-snow.jpg) |
+
+- **Forecast panel.** Double-click the weather widget to expand it. Switch between current conditions, hourly forecasts and the next five days. Double-click the small clock to return.
+- **Position and size.** Drag the panel, resize from a corner or scroll over it. With the panel focused, use the arrow keys to move, + and − to resize, and 0 to reset.
+- **Light and rain.** Sunrise and sunset set the light. Rainfall intensity determines drop density, with a fallback based on the weather condition. Wind and gusts change the angle of the drops. Ripples follow their impact on the lake.
+- **Sound.** Rain, wind and thunder are optional. The sound mix separates sustained wind from short gusts. Audio starts off and can be previewed in Settings.
+
+[View the interactive preview](https://viacheslavmurakhin.com/flipclock#weather-preview) · [Photograph credit](NOTICE.md)
 
 ## What I Owned
 

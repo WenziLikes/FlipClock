@@ -12,6 +12,12 @@ FlipClock Display launched publicly on the Mac App Store on August 10, 2026. **V
 
 [Mac App Store](https://apps.apple.com/app/flipclock-display/id6759590290) · [Product](https://vmnorth.com/flipclock) · [Support](https://vmnorth.com/flipclock/support) · [Privacy](https://vmnorth.com/flipclock/privacy) · [Terms](https://vmnorth.com/flipclock/terms)
 
+## Current prototype · December 2026
+
+I extended the native WeatherKit bridge to supply hourly and daily forecasts, sunrise and sunset, rainfall intensity and wind gusts. I built a movable forecast panel with keyboard controls and a landscape that changes with those conditions. The clock returns to its own background when the panel closes.
+
+I verified wind behaviour in both unit systems, calm conditions, gusts and high winds. Rain checks cover missing rates, dry thunderstorms and visual intensity changes that leave the audio mix stable. [Development screenshots](README.md#in-development--weather-over-banff) use test forecasts. The public release remains 1.2.0.
+
 ## What I Delivered
 
 ### A Complete Desktop Experience
