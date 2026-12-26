@@ -65,15 +65,15 @@ The clock above and these four settings screens come from the November 28 releas
 
 ## iPhone and iPad preview
 
-The iOS 1.1.0 preview supports iPhone and iPad running iOS or iPadOS 18 or later. The iPad layout adapts when the window is resized. iPad supports a Home Screen widget and iPhone supports StandBy. Optional iCloud Keychain sync covers 11 preferences. The screenshots use demo data.
+The iOS 1.1.0 preview supports iPhone and iPad running iOS or iPadOS 18 or later. The iPad layout adapts when the window is resized. iPad supports a Home Screen widget and iPhone supports StandBy. Optional iCloud Keychain sync covers 11 preferences. The screenshots use demo data from simulators. In portrait orientation the iPad places the settings below the clock. In a wide window they can sit beside it.
 
 **iPhone · Clock settings**
 
 <a href="screenshots/iphone-110.png"><img src="screenshots/iphone-110.png" width="300" alt="FlipClock clock elements, time format and live preview on iPhone"></a>
 
-**iPad · Resizable layout**
+**iPad · Portrait layout**
 
-[![iPad settings beside the clock](screenshots/ipad-110.png)](screenshots/ipad-110.png)
+[![Portrait iPad with settings below the clock](screenshots/ipad-110.png)](screenshots/ipad-110.png)
 
 ## Mac 1.4.0 preview
 

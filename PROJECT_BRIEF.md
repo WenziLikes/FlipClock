@@ -14,9 +14,11 @@ FlipClock Display launched publicly on the Mac App Store on August 10, 2026. **V
 
 ## iPhone and iPad preview
 
-The iOS 1.1.0 preview supports iPhone and iPad running iOS or iPadOS 18 or later. The iPad layout adapts when the window is resized. iPad supports a Home Screen widget and iPhone supports StandBy. Optional iCloud Keychain sync covers 11 preferences. The screenshots use demo data.
+The iOS 1.1.0 preview supports iPhone and iPad running iOS or iPadOS 18 or later. The iPad layout adapts when the window is resized. iPad supports a Home Screen widget and iPhone supports StandBy. Optional iCloud Keychain sync covers 11 preferences. The screenshots use demo data from simulators. In portrait orientation the iPad places the settings below the clock. In a wide window they can sit beside it.
 
-[![iPad settings beside the clock](screenshots/ipad-110.png)](screenshots/ipad-110.png)
+[iPhone · Clock settings](screenshots/iphone-110.png) · [Mobile help](https://vmnorth.com/flipclock/support#iphone) · [Widget data and removal](https://vmnorth.com/flipclock/privacy#iphone)
+
+[![Portrait iPad with settings below the clock](screenshots/ipad-110.png)](screenshots/ipad-110.png)
 
 ## Mac 1.4.0 · Preview
 
