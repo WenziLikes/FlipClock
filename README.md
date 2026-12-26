@@ -63,9 +63,33 @@ The clock above and these four settings screens come from the November 28 releas
 | **OLED protection** | **Smart exclusions** |
 | [![Configure pixel shifting and a pure black background](screenshots/oled.png)](screenshots/oled.png) | [![Choose when to delay automatic launch](screenshots/exclusions.png)](screenshots/exclusions.png) |
 
-## In development · Weather over Banff
+## iPhone and iPad preview
 
-I built a WeatherKit prototype that turns the forecast into a scene around the clock. These screenshots use demonstration data from a development build. **The expanded view is not included in Mac App Store version 1.2.0.**
+The iOS 1.1.0 preview supports iPhone and iPad running iOS or iPadOS 18 or later. The iPad layout adapts when the window is resized. iPad supports a Home Screen widget and iPhone supports StandBy. Optional iCloud Keychain sync covers 11 preferences. The screenshots use demo data.
+
+**iPhone · Clock settings**
+
+<a href="screenshots/iphone-110.png"><img src="screenshots/iphone-110.png" width="300" alt="FlipClock clock elements, time format and live preview on iPhone"></a>
+
+**iPad · Resizable layout**
+
+[![iPad settings beside the clock](screenshots/ipad-110.png)](screenshots/ipad-110.png)
+
+## Mac 1.4.0 preview
+
+Build 21 is a preview of Mac 1.4.0. The Mac App Store download is still 1.2.0.
+
+### Free · Optional iCloud sync
+
+Select **Settings → General → iCloud · Mac + iPhone** on the device with the settings you want to keep. Enable it on the second compatible device using the same Apple Account with iCloud Keychain enabled. The redesigned settings panel lets you preview the clock and weather, adjust glass tint and collapse the controls.
+
+The 11 shared preferences cover the clock, date, theme, OLED pixel shift, temperature unit and coloured weather icons. Photos, city, coordinates, forecasts, sounds and purchases stay outside the shared record. Switching sync off clears the local comparison snapshot and leaves the shared item in Keychain.
+
+[![The iCloud row selected in General using a simulated connection](screenshots/icloud-140.jpg)](screenshots/icloud-140.jpg)
+
+### Pro · Weather over Banff
+
+I built an interactive WeatherKit forecast that changes the scene around the clock. These screenshots use demonstration data from a development build. **The expanded view is not included in Mac App Store version 1.2.0.**
 
 [![A movable forecast panel over a rainy mountain lake in Banff](screenshots/banff-rain.jpg)](screenshots/banff-rain.jpg)
 
@@ -126,7 +150,7 @@ I designed privacy into the product rather than treating it as a release-only do
 - The macOS app contains no analytics, tracking, or advertising SDKs. It also contains no device fingerprinting or developer-operated crash reporting.
 - The core clock works locally and does not make weather or location requests.
 - Optional weather starts only after the user enables it and saves a coarse or precise location. The selected coordinates are sent directly to Apple WeatherKit and Apple geocoding, not to VM North or a developer-owned weather proxy.
-- Settings, selected coordinates, cached Apple Weather responses, and the StoreKit entitlement result are stored locally in the app sandbox. They are not synced to a FlipClock account or stored in a developer database.
+- Settings, selected coordinates, cached Apple Weather responses, and the StoreKit entitlement result are stored locally in the app sandbox. VM North has no settings database. In the 1.4.0 preview, users can opt in to share the 11 preferences above through Apple’s iCloud Keychain.
 - Apple processes App Store purchases. FlipClock receives the entitlement result needed to unlock Pro and does not receive payment-card details.
 
 The complete disclosure, including how to disable weather and remove locally stored coordinates and caches, is available in the [Privacy Policy](https://vmnorth.com/flipclock/privacy).

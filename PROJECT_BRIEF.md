@@ -12,11 +12,21 @@ FlipClock Display launched publicly on the Mac App Store on August 10, 2026. **V
 
 [Mac App Store](https://apps.apple.com/app/flipclock-display/id6759590290) · [Product](https://vmnorth.com/flipclock) · [Support](https://vmnorth.com/flipclock/support) · [Privacy](https://vmnorth.com/flipclock/privacy) · [Terms](https://vmnorth.com/flipclock/terms)
 
-## Current prototype · December 2026
+## iPhone and iPad preview
+
+The iOS 1.1.0 preview supports iPhone and iPad running iOS or iPadOS 18 or later. The iPad layout adapts when the window is resized. iPad supports a Home Screen widget and iPhone supports StandBy. Optional iCloud Keychain sync covers 11 preferences. The screenshots use demo data.
+
+[![iPad settings beside the clock](screenshots/ipad-110.png)](screenshots/ipad-110.png)
+
+## Mac 1.4.0 · Preview
+
+I built optional two-way sync for 11 display preferences using iCloud Keychain. Sync is free and off by default. The settings window checks for changes every second while active. Delivery depends on iCloud. The scheduler preserves edits made during a read and ignores stale results after a reset.
+
+### Expanded Pro forecast
 
 I extended the native WeatherKit bridge to supply hourly and daily forecasts, sunrise and sunset, rainfall intensity and wind gusts. I built a movable forecast panel with keyboard controls and a landscape that changes with those conditions. The clock returns to its own background when the panel closes.
 
-I verified wind behaviour in both unit systems, calm conditions, gusts and high winds. Rain checks cover missing rates, dry thunderstorms and visual intensity changes that leave the audio mix stable. [Development screenshots](README.md#in-development--weather-over-banff) use test forecasts. The public release remains 1.2.0.
+I verified wind behaviour in both unit systems, calm conditions, gusts and high winds. Rain checks cover missing rates, dry thunderstorms and visual intensity changes that leave the audio mix stable. [Development screenshots](README.md#pro--weather-over-banff) use test forecasts. The public release remains 1.2.0.
 
 ## What I Delivered
 
@@ -38,7 +48,7 @@ I used Tauri and Rust to coordinate windows, displays, idle state, persistence, 
 
 ### Privacy and Accessibility
 
-I made the core clock local and account-free. The macOS app contains no analytics, tracking, or advertising SDKs. It also contains no device fingerprinting or developer-operated crash reporting. Optional weather starts only after the user enables it and saves a coarse or precise location; the selected coordinates go directly to Apple WeatherKit and Apple geocoding rather than to VM North. Settings, selected coordinates, cached weather, and entitlement state remain in the app sandbox and are not stored in a developer database. I also implemented semantic controls, descriptive labels, live regions, contrast support, reduced-motion behaviour, and non-colour-only status cues.
+I made the core clock local and account-free. The macOS app contains no analytics, tracking, or advertising SDKs. It also contains no device fingerprinting or developer-operated crash reporting. Optional weather starts only after the user enables it and saves a coarse or precise location; the selected coordinates go directly to Apple WeatherKit and Apple geocoding rather than to VM North. The shared settings exclude photos, city, coordinates, forecasts, sounds and purchases. VM North does not store a copy. I also implemented semantic controls, descriptive labels, live regions, contrast support, reduced-motion behaviour, and non-colour-only status cues.
 
 ### Release Ownership
 
