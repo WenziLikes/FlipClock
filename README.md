@@ -81,7 +81,9 @@ The Mac App Store offers 1.2.0. The 1.4.0 preview below uses the updated setting
 
 ### Free · Optional iCloud sync
 
-Select **Settings → General → iCloud · Mac, iPhone, iPad** on the device with the settings you want to keep. Enable it on the second compatible device using the same Apple Account with iCloud Keychain enabled. The redesigned settings panel lets you preview the clock and weather, adjust glass tint and collapse the controls.
+![Updated Mac iCloud setting with simulated sync](screenshots/icloud-setting.png)
+
+Start on the device with the settings you want to keep. Open **Settings → General** on Mac or **General → Controls** on iPhone or iPad. Turn on **iCloud · Mac, iPhone, iPad**. On Mac build 21, the same control reads **iCloud · Mac + iPhone**. Enable it on the second compatible device using the same Apple Account with iCloud Keychain enabled. The redesigned settings panel lets you preview the clock and weather, adjust glass tint and collapse the controls.
 
 The 11 shared preferences cover the clock, date, theme, OLED pixel shift, temperature unit and coloured weather icons. Photos, city, coordinates, forecasts, sounds and purchases stay outside the shared record. Switching sync off clears the local comparison snapshot and leaves the shared item in Keychain.
 
