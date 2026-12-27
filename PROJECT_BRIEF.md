@@ -20,6 +20,10 @@ The iOS 1.1.0 preview supports iPhone and iPad running iOS or iPadOS 18 or later
 
 [![Portrait iPad with settings below the clock](screenshots/ipad-110.png)](screenshots/ipad-110.png)
 
+## Pro checkout · Development preview
+
+[Plan selection and restoration](./README.md#pro-on-mac-iphone-and-ipad--development-preview) · [Mac](screenshots/pro-mac.png) · [iPhone](screenshots/pro-iphone.png) · [iPad](screenshots/pro-ipad.png). The displayed prices are test values.
+
 ## Mac 1.4.0 · Preview
 
 I built optional two-way sync for 11 display preferences using iCloud Keychain. Sync is free and off by default. The settings window checks for changes every second while active. Delivery depends on iCloud. The scheduler preserves edits made during a read and ignores stale results after a reset.

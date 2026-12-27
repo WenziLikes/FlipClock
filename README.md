@@ -75,6 +75,18 @@ The iOS 1.1.0 preview supports iPhone and iPad running iOS or iPadOS 18 or later
 
 [![Portrait iPad with settings below the clock](screenshots/ipad-110.png)](screenshots/ipad-110.png)
 
+## Pro on Mac, iPhone and iPad · Development preview
+
+Choose Yearly or Lifetime, check the price and confirm the selected plan. StoreKit determines whether the three-day trial appears. The annual plan renews until cancelled. Lifetime is a single purchase. The preview is designed to recognise Pro on supported devices using the same Apple Account. If access is missing, open General and use Restore Purchases. Display sync through iCloud Keychain does not transfer purchases.
+
+| Mac · Yearly | iPad · Yearly | iPhone · Yearly |
+| --- | --- | --- |
+| [![Mac plan selection](screenshots/pro-mac.png)](screenshots/pro-mac.png) | [![iPad plan selection](screenshots/pro-ipad.png)](screenshots/pro-ipad.png) | <a href="screenshots/pro-iphone.png"><img src="screenshots/pro-iphone.png" width="140" alt="iPhone trial and renewal price"></a> |
+
+[iPhone · Lifetime](screenshots/pro-iphone-lifetime.png) · [Landscape](screenshots/pro-iphone-landscape.png) · [Restore help](https://vmnorth.com/flipclock/support#pro-preview)
+
+December 27 development captures with sample prices. The mobile examples use Russian. Local StoreKit tests passed separately on iPhone and iPad simulators. Restoring the same purchase across three physical devices still needs a shared Sandbox account. These screens postdate Mac build 21 and mobile build 14.
+
 ## Mac 1.4.0 preview
 
 The Mac App Store offers 1.2.0. The 1.4.0 preview below uses the updated settings label from development after build 21. The screenshot shows a simulated connection.
@@ -102,7 +114,7 @@ I built an interactive WeatherKit forecast that changes the scene around the clo
 - **Forecast panel.** Double-click the weather widget to expand it. Switch between current conditions, hourly forecasts and the next five days. Double-click the small clock to return.
 - **Position and size.** Drag the panel, resize from a corner or scroll over it. With the panel focused, use the arrow keys to move, + and − to resize, and 0 to reset.
 - **Light and rain.** Sunrise and sunset set the light. Rainfall intensity determines drop density, with a fallback based on the weather condition. Wind and gusts change the angle of the drops. Ripples follow their impact on the lake.
-- **Sound.** Rain, wind and thunder are optional. The sound mix separates sustained wind from short gusts. Audio starts off and can be previewed in Settings.
+- **Sound.** Rain, wind and thunder are optional. The sound mix separates sustained wind from short gusts. Audio starts off and can be previewed in Settings. In the December 27 development preview, sustained wind starts at 15 km/h and gusts at 25 km/h if they exceed the sustained speed.
 
 [View the interactive preview](https://viacheslavmurakhin.com/flipclock#weather-preview) · [Photograph credit](NOTICE.md)
 
