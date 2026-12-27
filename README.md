@@ -77,11 +77,11 @@ The iOS 1.1.0 preview supports iPhone and iPad running iOS or iPadOS 18 or later
 
 ## Mac 1.4.0 preview
 
-Build 21 is a preview of Mac 1.4.0. The Mac App Store download is still 1.2.0.
+The Mac App Store offers 1.2.0. The 1.4.0 preview below uses the updated settings label from development after build 21. The screenshot shows a simulated connection.
 
 ### Free · Optional iCloud sync
 
-Select **Settings → General → iCloud · Mac + iPhone** on the device with the settings you want to keep. Enable it on the second compatible device using the same Apple Account with iCloud Keychain enabled. The redesigned settings panel lets you preview the clock and weather, adjust glass tint and collapse the controls.
+Select **Settings → General → iCloud · Mac, iPhone, iPad** on the device with the settings you want to keep. Enable it on the second compatible device using the same Apple Account with iCloud Keychain enabled. The redesigned settings panel lets you preview the clock and weather, adjust glass tint and collapse the controls.
 
 The 11 shared preferences cover the clock, date, theme, OLED pixel shift, temperature unit and coloured weather icons. Photos, city, coordinates, forecasts, sounds and purchases stay outside the shared record. Switching sync off clears the local comparison snapshot and leaves the shared item in Keychain.
 
