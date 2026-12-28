@@ -6,7 +6,7 @@
 
 **I designed and built a privacy-first fullscreen clock for macOS as a complete desktop product.**
 
-[Mac App Store](https://apps.apple.com/app/flipclock-display/id6759590290) · [Product](https://vmnorth.com/flipclock) · [Support](https://vmnorth.com/flipclock/support) · [Privacy](https://vmnorth.com/flipclock/privacy) · [Terms](https://vmnorth.com/flipclock/terms)
+[Mac App Store](https://apps.apple.com/app/flipclock-display/id6759590290) · [Studio overview](https://vmnorth.com/flipclock) · [How I built FlipClock](https://viacheslavmurakhin.com/flipclock#developer-notes) · [Support](https://vmnorth.com/flipclock/support) · [Privacy](https://vmnorth.com/flipclock/privacy) · [Terms](https://vmnorth.com/flipclock/terms)
 
 ![FlipClock Display fullscreen product view](./screenshots/product-hero.png)
 
@@ -116,7 +116,7 @@ I built an interactive WeatherKit forecast that changes the scene around the clo
 - **Light and rain.** Sunrise and sunset set the light. Rainfall intensity determines drop density, with a fallback based on the weather condition. Wind and gusts change the angle of the drops. Ripples follow their impact on the lake.
 - **Sound.** Rain, wind and thunder are optional. The sound mix separates sustained wind from short gusts. Audio starts off and can be previewed in Settings. In the December 27 development preview, sustained wind starts at 15 km/h and gusts at 25 km/h if they exceed the sustained speed.
 
-[View the interactive preview](https://viacheslavmurakhin.com/flipclock#weather-preview) · [Photograph credit](NOTICE.md)
+[Interactive studio preview](https://vmnorth.com/flipclock#weather-preview) · [Portfolio preview](https://viacheslavmurakhin.com/flipclock#weather-preview) · [Photograph credit](NOTICE.md)
 
 ## What I Owned
 
