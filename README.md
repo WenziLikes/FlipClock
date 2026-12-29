@@ -8,7 +8,9 @@
 
 [Mac App Store](https://apps.apple.com/app/flipclock-display/id6759590290) · [Studio overview](https://vmnorth.com/flipclock) · [How I built FlipClock](https://viacheslavmurakhin.com/flipclock#developer-notes) · [Support](https://vmnorth.com/flipclock/support) · [Privacy](https://vmnorth.com/flipclock/privacy) · [Terms](https://vmnorth.com/flipclock/terms)
 
-![FlipClock Display fullscreen product view](./screenshots/product-hero.png)
+**macOS 1.4.0 Preview** · [Clock, schedule and background](#mac-140-gallery) · Mac App Store release 1.2.0
+
+![FlipClock Display 1.4.0 preview in fullscreen mode](./screenshots/product-hero.png)
 
 ## Project Snapshot
 
@@ -53,14 +55,20 @@ The core clock works locally without an account or internet connection. Weather 
 - I added automatic idle launch, cursor management, display selection, and window behaviour that feel native to macOS.
 - I made the product a regular macOS application with an idle-triggered overlay; it is not a `.saver` module.
 
-## Screenshots from version 1.2.0
+## Mac 1.4.0 gallery
 
-The clock above and these four settings screens come from the November 28 release. Select a screenshot to open it at full size.
+[Clock](screenshots/product-hero.png), Schedule and Background · Pro show the 1.4.0 development interface. The captures use a fixed example time, simulated macOS capabilities and a test Pro entitlement. The [studio](https://vmnorth.com/flipclock) and [portfolio](https://viacheslavmurakhin.com/flipclock) use the same three images.
 
 | Launch schedule | Custom background · Pro |
 | --- | --- |
 | [![Schedule an overnight window and require an external display](screenshots/schedule.png)](screenshots/schedule.png) | [![Choose a gradient for the fullscreen clock](screenshots/background.png)](screenshots/background.png) |
-| **OLED protection** | **Smart exclusions** |
+
+## Screenshots from version 1.2.0
+
+These two settings screens show the November 28 Mac App Store release.
+
+| OLED protection | Smart exclusions |
+| --- | --- |
 | [![Configure pixel shifting and a pure black background](screenshots/oled.png)](screenshots/oled.png) | [![Choose when to delay automatic launch](screenshots/exclusions.png)](screenshots/exclusions.png) |
 
 ## iPhone and iPad preview
