@@ -57,6 +57,8 @@ The core clock works locally without an account or internet connection. Weather 
 
 ## Mac 1.4.0 gallery
 
+[Watch the 20-second preview](screenshots/preview-140.mp4) · [Video cover](screenshots/poster-140.png). Recorded from the 1.4.0 development interface with simulated Mac capabilities.
+
 [Clock](screenshots/product-hero.png), Schedule and Background · Pro show the 1.4.0 development interface. The captures use a fixed example time, simulated macOS capabilities and a test Pro entitlement. The [studio](https://vmnorth.com/flipclock) and [portfolio](https://viacheslavmurakhin.com/flipclock) use the same three images.
 
 | Launch schedule | Custom background · Pro |
@@ -94,6 +96,17 @@ Choose Yearly or Lifetime, check the price and confirm the selected plan. StoreK
 [iPhone · Lifetime](screenshots/pro-iphone-lifetime.png) · [Landscape](screenshots/pro-iphone-landscape.png) · [Restore help](https://vmnorth.com/flipclock/support#pro-preview)
 
 December 27 development captures with sample prices. The mobile examples use Russian. Local StoreKit tests passed separately on iPhone and iPad simulators. Restoring the same purchase across three physical devices still needs a shared Sandbox account. These screens postdate Mac build 21 and mobile build 14.
+
+### Free and active Pro on iPhone and iPad
+
+The current mobile preview is **1.1.0 (15)**. Paid options show a PRO badge until you unlock Pro or restore access. These simulator captures from December 28 show the same settings in both states.
+
+| Device | Free | Pro active |
+| --- | --- | --- |
+| iPhone | <img src="screenshots/flipclock-iphone-free-110-b15.webp" alt="iPhone themes with Pro badges" width="165"> | <img src="screenshots/flipclock-iphone-active-110-b15.webp" alt="Unlocked themes on iPhone" width="165"> |
+| iPad | <img src="screenshots/flipclock-ipad-free-110-b15.webp" alt="iPad themes with Pro badges" width="280"> | <img src="screenshots/flipclock-ipad-active-110-b15.webp" alt="Unlocked themes on iPad" width="280"> |
+
+[Studio comparison](https://vmnorth.com/flipclock#pro-themes) · [Portfolio comparison](https://viacheslavmurakhin.com/flipclock#pro-themes)
 
 ## Mac 1.4.0 preview
 
